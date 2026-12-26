@@ -1,11 +1,12 @@
-# React + Vite
+# Scholar Creator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React and Vite project for a scholarship-related website. The application code is in [`src/`](src/) and the project uses Firebase, Tailwind CSS and React Router.
 
-Currently, two official plugins are available:
+## Run locally
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```sh
+npm install
+npm run dev
+```
 
-
-url https://www.scholarcreators.com/
+Configure any Firebase and application settings required by your own environment before using connected features. `npm run build` builds the application and `npm run lint` runs ESLint. The repository includes a checked-in environment file; review its contents and replace any credentials before using this project.
